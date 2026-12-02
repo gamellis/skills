@@ -21,6 +21,32 @@ A skill is a folder with a `SKILL.md` describing a task in enough detail that an
 
 `session-handoff` is adapted from [`claude-handoff`](https://github.com/mattpocock/skills/blob/main/skills/in-progress/claude-handoff/SKILL.md) by [Matt Pocock](https://github.com/mattpocock). His version hands off to a background agent; this one delivers the same summary as a clickable session card.
 
+## Fresh machine setup
+
+[`install.sh`](install.sh) is the canonical manifest of global skills installed across my machines (both macOS and Linux/Omarchy). On a fresh machine, run:
+
+```bash
+./install.sh
+```
+
+Use `./install.sh --dry-run` to preview the exact `npx skills add` commands, or pass `--agent <name>` to override the default targets (`claude-code` and `antigravity`; Codex reads `~/.agents/skills` natively).
+
+### Tracked external skill packs
+
+| Category | Source | Scope |
+|---|---|---|
+| **Web & UX** | `GoogleChrome/modern-web-guidance` | Modern HTML/CSS/client JS best practices |
+| **Web & UX** | `ChromeDevTools/chrome-devtools-mcp` | DevTools debugging, a11y, LCP, cookies, memory leaks |
+| **Web & UX** | `vercel-labs/agent-skills` (`web-design-guidelines`) | Web Interface Guidelines & pre-ship UX audit |
+| **Web & UX** | `emilkowalski/skills` (`emil-design-eng`, `animate`, `review-animations`, `animation-performance`, `remove-animations`) | Linear/Vercel-grade interaction polish & motion craft |
+| **Web & UX** | `dammyjay93/interface-design` (`interface-design`) | SaaS workspace hierarchy, density, and spatial rhythm |
+| **Engineering** | `mattpocock/skills` | TDD, grilling, specs/tickets, writing, codebase design |
+| **Engineering** | `ast-grep/agent-skill` | Structural AST code search |
+| **Engineering** | `schpet/linear-cli` | Linear issue/project management |
+| **Engineering** | `cursor/plugins` (`thermos`) | Thermos workflow |
+| **Engineering** | `typesafe-ai/skills` | TypeSafe Decision Models |
+| **Cloudflare** | `cloudflare/skills` | Workers, Durable Objects, Agents SDK, Wrangler, `cf` CLI |
+
 ## License
 
 [MIT](LICENSE)
